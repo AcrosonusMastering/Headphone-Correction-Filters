@@ -149,6 +149,7 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 - ANKER_Q30
 - ANKER_SOUNDCORE_P3I
 - Anker_Soundcore_Liberty_5_Pro
+- Anker_soundcore_Space_2_Pro
 
 ### Apple
 - Apple AirPod Max 2
@@ -169,6 +170,7 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 ### Audio-Technica
 - Audio-Technica ATH-M50X
 - Audio-Technica ATH-ADX3000
+- Audio-Technica_ATH-AL5NC
 
 ### Bang_&_Olufsen
 - Bang_&_Olufsen_Beoplay_H
@@ -216,6 +218,9 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 ### EarFun
 - EarFun_Air_Pro_4+
 
+### Edifier
+Edifier_W800BT_Profilters
+
 ### FiiO
 - FiiO FT1
 - FiiO FT1 Pro
@@ -262,18 +267,21 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 ### Logitech
 - Logitech G535 Lightspeed BT
 - Logitech G Pro X 2 Lightspeed BT
+- Logitech_G_PRO_X3_LIGHTSPEED
 
 ### Moondrop
 - Moondrop Space Travel 2
 
 ### Nothing
 - Nothing Headphone (1)
+- Nothing_Headphone_(1)_Pro
 - Nothing Headphone (a)
 - CMF_Headphone_Pro
 - CMF_Buds_Pro_2
 
 ### Razer
 - Razer BlackShark V2 Pro (3)
+- Razer_Hammerhead_V3_X_HyperSpeed
 
 ### Samsung
 - Samsung Galaxy Buds 3
@@ -300,6 +308,7 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 - Skullcandy_Crusher_1080 A
 
 ### Sony
+- Sony_WH-CH730N 
 - Sony_INZONE_Buds_Truly_
 - Sony_INZONE_E9
 - Sony_INZONE_H6_Air
@@ -310,6 +319,7 @@ In this folder, the headphone response curve is based on the Harman 'hybrid' tar
 - Sony WF-1000XM6
 - Sony WH-CH720N BT
 - Sony WH-1000XM4
+- Sony_WH-1000XM4C
 - Sony WH-1000XM5
 - Sony WH-1000XM6
 

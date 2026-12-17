@@ -1,13 +1,18 @@
 Changelog:
 <details>
-<summary>Changelog:Headphones added</summary>
+<summary>Changelog:Headphones added 2026/12/17</summary>
 
 ### Headphones added
 In headphone calibration folder with the target curve update
-- Sonos_ace_ulra
-- Beats_360
-- Sony_IER-M500
--Beyerdynamic_MMX_330_PRO
+
+- Anker_soundcore_Space_2_Pro
+- Audio-Technica_ATH-AL5NC
+- Edifier_W800BT_Profilters
+- Logitech_G_PRO_X3_LIGHTSPEED
+- Nothing_Headphone_(1)_Pro
+- Razer_Hammerhead_V3_X_HyperSpeed
+- Sony_WH-1000XM4C
+- Sony_WH-CH730N
 
 
 In this folder, the headphone response curve is based on the Harman 'hybrid' target curve—not the latest Brüel & Kjær (B&K) Type 5128-B target—but it still solves a lot of issues.
